@@ -1,0 +1,57 @@
+{
+  "project_info": {
+    "project_number": "385655690589",
+    "project_id": "push-notify-dcb3c",
+    "storage_bucket": "push-notify-dcb3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385655690589:android:4325a8d138a6e4cd3f84b4",
+        "android_client_info": {
+          "package_name": "com.vivek_hcs.PN_Test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALYz3jh2Ip8KRLr2c2Tk3xOxk0KldGJ5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385655690589:android:f54323b0336f39993f84b4",
+        "android_client_info": {
+          "package_name": "com.vivekkumar553.mypushnotification"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "385655690589-g5gfoii45lcj53cpgcs3dr2p3adnujok.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vivekkumar553.mypushnotification",
+            "certificate_hash": "f0919551db9176e4f6146200d286046f878668e7"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALYz3jh2Ip8KRLr2c2Tk3xOxk0KldGJ5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
